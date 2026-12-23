@@ -8,6 +8,7 @@ class Solution {
         for (path in paths){
             if (path[1] !in starting_cities){
                 return path[1]
+                
             }
         }
         return " "
